@@ -1,0 +1,94 @@
+{
+ "demo": {
+  "laser_energy_J": 0.1,
+  "absorbed_J": 0.07995424403146258,
+  "absorption": 0.7995424403146257,
+  "radiated_J": 0.0640093128226813,
+  "inband_J": 0.004987319644955066,
+  "kinetic_J": 0.015358065919570464,
+  "internal_final_J": 0.000586865289238876,
+  "ce_4pi": 0.04987319644955066,
+  "ce_2pi_collector": 0.02867708795849163,
+  "collector_hemisphere_fraction": 0.575,
+  "spectral_efficiency": 0.07791553174099755,
+  "peak_temperature_eV": 29.093811837316363,
+  "final_radius_m": 0.006054191991954145,
+  "final_velocity_m_s": 48670.23729462127,
+  "photons_inband": 338941104106043.56,
+  "energy_residual": 3.5096181931704174e-13,
+  "energy_residual_quadrature": 2.13904459580486e-11,
+  "work_vs_kinetic": 1.823044454223096e-12,
+  "rep_rate_Hz": 50000.0,
+  "inband_power_W_4pi": 249.33047507196596,
+  "inband_power_W_collector_hemisphere": 143.3650231663804,
+  "pulse_energy_sigma_rel": 0.0328184603698305,
+  "table_max_residual": 1.4784401358124987e-11,
+  "table_clamped_pulses": 0,
+  "dose_error_open_N1": 0.032818460369826156,
+  "dose_error_open_N3": 0.018712719656324595,
+  "dose_error_open_N10": 0.01012708114054145,
+  "dose_error_open_N30": 0.005716710227111979,
+  "dose_error_open_N100": 0.0031154152374855246,
+  "dose_error_open_N300": 0.0018091077730523304,
+  "dose_error_open_N1000": 0.0010047290412736442,
+  "dose_error_controlled_N1": 0.04299562867223461,
+  "dose_error_controlled_N3": 0.01563260700753644,
+  "dose_error_controlled_N10": 0.004720646021936572,
+  "dose_error_controlled_N30": 0.001566300082903233,
+  "dose_error_controlled_N100": 0.000468307348089195,
+  "dose_error_controlled_N300": 0.00015725638545100517,
+  "dose_error_controlled_N1000": 4.715754419839749e-05
+ },
+ "energy_scan": {
+  "best_energy_J": 2.5118864315095824,
+  "best_ce_2pi": 0.057740964494714386,
+  "T_at_best_eV": 46.7519391323046
+ },
+ "target_map": {
+  "best_radius_m": 0.00026,
+  "best_waist_m": 0.00011999999999999999,
+  "best_ce_2pi": 0.030661083928808938
+ },
+ "duration": {
+  "flat_top": {
+   "best_fwhm_s": 1.239647401705945e-08,
+   "best_ce_2pi": 0.045713918067141944
+  },
+  "gaussian": {
+   "best_fwhm_s": 9.333892409240625e-09,
+   "best_ce_2pi": 0.04337245798550402
+  },
+  "sech2": {
+   "best_fwhm_s": 9.333892409240625e-09,
+   "best_ce_2pi": 0.04345173108414877
+  }
+ },
+ "dose": {
+  "table_interp_error": 1.1327706384370839e-05,
+  "table_max_residual": 1.724622260558916e-11
+ },
+ "uncertainty": {
+  "ce_2pi_p5": 0.00506162716423758,
+  "ce_2pi_median": 0.02031473756675458,
+  "ce_2pi_p95": 0.04612206746613064,
+  "spearman": {
+   "c_eff": -0.2529254406042572,
+   "gamma": -0.5354850938429846,
+   "emissivity": -0.4540591382467383,
+   "f_max": 0.16590252346074616,
+   "t_opt_ev": -0.29976038567177843,
+   "log_width": 0.30069309338521394,
+   "absorptivity": 0.4261279755092698,
+   "heated_fraction": -0.24418988899061567
+  },
+  "peak_T_eV_p5_p95": [
+   20.196327484853427,
+   35.880843223690206
+  ],
+  "max_residual": 4.571982729778552e-12
+ },
+ "validation": {
+  "passed": 33,
+  "total": 33
+ }
+}

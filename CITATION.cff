@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EUV Source Simulator: tin-droplet laser-produced plasma energy balance, conversion efficiency and dose stability"
+type: software
+authors:
+  - name: "CommonCapital"
+version: 0.1.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/CommonCapital/EUV-Source-Simulator"
+url: "https://github.com/CommonCapital/EUV-Source-Simulator"
+keywords:
+  - extreme ultraviolet
+  - EUV lithography
+  - laser-produced plasma
+  - tin
+  - conversion efficiency
+  - energy balance
+  - dose control
+  - Monte Carlo
+abstract: >-
+  A tested Python library and interactive Streamlit app for a reduced model of a
+  tin-droplet EUV light source. A Gaussian laser pulse is intercepted by an
+  expanded tin target (Marcum Q overlap with placement error), heats a lumped
+  plasma whose energy balance (absorption, gray or linear radiation, adiabatic
+  expansion work, other losses) is integrated with exact energy accounting, and
+  radiates a prescribed tin spectrum (an unresolved transition array at 13.5 nm
+  plus a continuum) whose in-band share depends on temperature. The engine reports
+  conversion efficiency, spectra, photon numbers and angular emission, simulates
+  pulse trains with targeting, energy and timing jitter and an integral dose
+  controller, and exports a spectral source for a collector engine. It is verified
+  against closed forms, conservation laws and independent methods; absolute
+  conversion efficiency is not validated against measurements.
+references:
+  - type: article
+    title: "Physics of laser-driven tin plasma sources of EUV radiation for nanolithography"
+    authors:
+      - family-names: "Versolato"
+        given-names: "Oscar O."
+    journal: "Plasma Sources Science and Technology"
+    volume: 28
+    start: "083001"
+    year: 2019
+    doi: "10.1088/1361-6595/ab3302"
+  - type: article
+    title: "Physical processes in EUV sources for microlithography"
+    authors:
+      - family-names: "Banine"
+        given-names: "V. Y."
+      - family-names: "Koshelev"
+        given-names: "K. N."
+      - family-names: "Swinkels"
+        given-names: "G. H. P. M."
+    journal: "Journal of Physics D: Applied Physics"
+    volume: 44
+    start: "253001"
+    year: 2011
+    doi: "10.1088/0022-3727/44/25/253001"
+  - type: article
+    title: "Spectroscopy of highly charged ions and its relevance to EUV and soft x-ray source development"
+    authors:
+      - family-names: "O'Sullivan"
+        given-names: "Gerry"
+      - name: "and others"
+    journal: "Journal of Physics B: Atomic, Molecular and Optical Physics"
+    volume: 48
+    start: "144025"
+    year: 2015
+    doi: "10.1088/0953-4075/48/14/144025"

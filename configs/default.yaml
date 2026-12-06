@@ -1,0 +1,41 @@
+# Illustrative tin-droplet source (not a machine recipe). Numbers are SI unless a unit is given.
+target:
+  droplet_radius: 13.5 um     # liquid tin droplet
+  heated_fraction: 0.3        # share of the droplet mass that becomes plasma
+  radius: 150 um              # target radius when the main pulse arrives (after a pre-pulse)
+laser:
+  energy: 100 mJ
+  kind: gaussian              # gaussian | flat_top | sech2
+  fwhm: 20 ns
+  t_peak: 40 ns
+  waist: 100 um               # 1/e^2 intensity radius at the target
+  absorptivity: 0.8
+  offset: 0 um
+plasma:
+  c_eff: 30                   # internal energy per atom per k_B T (toy equation of state)
+  gamma: 1.2
+  radiation: gray             # gray | linear | none
+  emissivity: 0.003
+  expansion: true
+spectrum:
+  uta_fwhm: 1 nm
+  f_max: 0.6
+  t_opt_ev: 35
+  log_width: 0.35
+angular:
+  a: -0.3                     # brighter towards the collector (-z)
+  b: 0.0
+solver:
+  rtol: 1.0e-8
+  t_end: 160 ns
+train:
+  rep_rate: 50 kHz
+  n_pulses: 4000
+  position_sigma: 5 um
+  energy_sigma: 0.02
+  timing_sigma: 2 ns
+  gain: 0.5                   # dose control; 0 = open loop
+  seed: 1
+  windows: [1, 3, 10, 30, 100, 300, 1000]
+export:
+  n_rays: 20000

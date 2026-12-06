@@ -1,0 +1,11 @@
+# A target smaller than the laser spot: absorption is limited and the in-band energy
+# becomes sensitive to droplet placement.
+target:
+  radius: 50 um
+laser:
+  energy: 100 mJ
+  waist: 100 um
+train:
+  n_pulses: 4000
+  position_sigma: 10 um
+  gain: 0.5
